@@ -4,7 +4,7 @@
 
 This project analyses two years of online store orders. It uses a practice dataset, not real company data.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Tools
 Excel, Power Query, Power Pivot, DAX, PivotTables and PivotCharts
